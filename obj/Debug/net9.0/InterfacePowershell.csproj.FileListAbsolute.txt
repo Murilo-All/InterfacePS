@@ -6,3 +6,4 @@ C:\Users\monic\Desktop\interface_shel\InterfacePowershell.ps1\obj\Debug\net9.0\I
 C:\Users\monic\Desktop\interface_shel\InterfacePowershell.ps1\obj\Debug\net9.0\InterfacePowershell.AssemblyInfoInputs.cache
 C:\Users\monic\Desktop\interface_shel\InterfacePowershell.ps1\obj\Debug\net9.0\InterfacePowershell.AssemblyInfo.cs
 C:\Users\monic\Desktop\interface_shel\InterfacePowershell.ps1\obj\Debug\net9.0\InterfacePowershell.csproj.CoreCompileInputs.cache
+C:\Users\monic\Desktop\interface_shel\InterfacePowershell.ps1\obj\Debug\net9.0\InterfacePowershell.sourcelink.json
